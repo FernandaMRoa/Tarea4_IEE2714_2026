@@ -1,0 +1,572 @@
+{
+  "niveles": 5,
+  "filtro": "B3 = [1, 4, 6, 4, 1]/16",
+  "borde": "mirror",
+  "imagen": {
+    "archivo": "imagenes\\memorial.hdr",
+    "forma": [
+      768,
+      512
+    ],
+    "Y_min": 0.0006197814941406248,
+    "Y_max": 227.07399999999998,
+    "rango_dinamico": 366377.50908464234,
+    "compresion": "logaritmica (min-max)",
+    "x_media": 0.2992029753907261,
+    "recortes": {
+      "roseton": [
+        40,
+        95,
+        180
+      ],
+      "vitrales": [
+        440,
+        250,
+        180
+      ]
+    }
+  },
+  "reconstruccion": {
+    "piramide": {
+      "rmse_float64": 5.1028609269503996e-20,
+      "max_abs_float64": 1.3877787807814457e-17,
+      "rmse_float32": 3.0264908634780596e-11,
+      "pixeles_exactos_float64": 0.9999338785807291
+    },
+    "starlet": {
+      "rmse_float64": 1.618992933742866e-20,
+      "max_abs_float64": 6.938893903907228e-18,
+      "rmse_float32": 9.304742740190441e-12,
+      "pixeles_exactos_float64": 0.9999796549479166
+    },
+    "eps_float64": 2.220446049250313e-16,
+    "eps_float32": 1.1920928955078125e-07
+  },
+  "capas": {
+    "piramide": [
+      {
+        "capa": "1",
+        "forma": [
+          768,
+          512
+        ],
+        "coeficientes": 393216,
+        "max_abs": 0.21245577776546615,
+        "desv_est": 0.022354686865914727,
+        "energia": 196.50301046678769
+      },
+      {
+        "capa": "2",
+        "forma": [
+          384,
+          256
+        ],
+        "coeficientes": 98304,
+        "max_abs": 0.1972668092476103,
+        "desv_est": 0.020824574252962223,
+        "energia": 42.63080967616025
+      },
+      {
+        "capa": "3",
+        "forma": [
+          192,
+          128
+        ],
+        "coeficientes": 24576,
+        "max_abs": 0.19056777056182483,
+        "desv_est": 0.022512094507888013,
+        "energia": 12.454979982772468
+      },
+      {
+        "capa": "4",
+        "forma": [
+          96,
+          64
+        ],
+        "coeficientes": 6144,
+        "max_abs": 0.2309660086306633,
+        "desv_est": 0.02600738381590443,
+        "energia": 4.15571262409865
+      },
+      {
+        "capa": "5",
+        "forma": [
+          48,
+          32
+        ],
+        "coeficientes": 1536,
+        "max_abs": 0.25180065779211125,
+        "desv_est": 0.03237218195735586,
+        "energia": 1.609747176520026
+      },
+      {
+        "capa": "residual",
+        "forma": [
+          24,
+          16
+        ],
+        "coeficientes": 384,
+        "max_abs": 0.6369349821191297,
+        "desv_est": 0.08922494687723484,
+        "energia": 36.565904643250015
+      }
+    ],
+    "starlet": [
+      {
+        "capa": "1",
+        "forma": [
+          768,
+          512
+        ],
+        "coeficientes": 393216,
+        "max_abs": 0.17456617503214594,
+        "desv_est": 0.017374368238722106,
+        "energia": 118.69987144829625
+      },
+      {
+        "capa": "2",
+        "forma": [
+          768,
+          512
+        ],
+        "coeficientes": 393216,
+        "max_abs": 0.16199868206110324,
+        "desv_est": 0.015367747583483903,
+        "energia": 92.86492201690508
+      },
+      {
+        "capa": "3",
+        "forma": [
+          768,
+          512
+        ],
+        "coeficientes": 393216,
+        "max_abs": 0.1419701910057356,
+        "desv_est": 0.01628156782459752,
+        "energia": 104.23741461498896
+      },
+      {
+        "capa": "4",
+        "forma": [
+          768,
+          512
+        ],
+        "coeficientes": 393216,
+        "max_abs": 0.1837726210833287,
+        "desv_est": 0.018479030465663206,
+        "energia": 134.27326420464368
+      },
+      {
+        "capa": "5",
+        "forma": [
+          768,
+          512
+        ],
+        "coeficientes": 393216,
+        "max_abs": 0.212267547305934,
+        "desv_est": 0.022614890299947538,
+        "energia": 201.1037718373599
+      },
+      {
+        "capa": "residual",
+        "forma": [
+          768,
+          512
+        ],
+        "coeficientes": 393216,
+        "max_abs": 0.6675706989584356,
+        "desv_est": 0.0870243725310271,
+        "energia": 38190.19761443053
+      }
+    ],
+    "piramide_total": 524160,
+    "piramide_redundancia": 1.3330078125,
+    "starlet_total": 2359296,
+    "starlet_redundancia": 6.0
+  },
+  "limites_visualizacion": [
+    0.07958320932214907,
+    0.0626132864345214,
+    0.0646718524585515,
+    0.08100159327480178,
+    0.10862008644050643
+  ],
+  "umbral": {
+    "0.02": {
+      "piramide": {
+        "conservados_por_capa": [
+          65.29490152994791,
+          70.63700358072916,
+          76.01725260416666,
+          76.79036458333334,
+          83.07291666666666
+        ],
+        "conservados_total": 66.98760538856305,
+        "coeficientes_no_nulos": 350865,
+        "rmse": 0.002020047320376062,
+        "max_abs_error": 0.012402062084144072,
+        "rmse_roseton": 0.0015484219203900386,
+        "fuera_de_rango": 0.00025431315104166663
+      },
+      "starlet": {
+        "conservados_por_capa": [
+          62.82780965169271,
+          66.78263346354166,
+          74.81638590494791,
+          72.90267944335938,
+          76.76773071289062
+        ],
+        "conservados_total": 70.81944783528645,
+        "coeficientes_no_nulos": 1392367,
+        "rmse": 0.002449486196199402,
+        "max_abs_error": 0.015111518382420475,
+        "rmse_roseton": 0.0019045988735745592,
+        "fuera_de_rango": 0.0
+      }
+    },
+    "0.05": {
+      "piramide": {
+        "conservados_por_capa": [
+          41.49424235026042,
+          46.5484619140625,
+          53.271484375,
+          52.864583333333336,
+          56.8359375
+        ],
+        "conservados_total": 43.17379948680352,
+        "coeficientes_no_nulos": 226134,
+        "rmse": 0.0073622191520100405,
+        "max_abs_error": 0.03275267644790553,
+        "rmse_roseton": 0.0059553636467360406,
+        "fuera_de_rango": 0.0
+      },
+      "starlet": {
+        "conservados_por_capa": [
+          38.677978515625,
+          41.61020914713542,
+          51.971944173177086,
+          47.818247477213546,
+          48.28999837239583
+        ],
+        "conservados_total": 45.673675537109375,
+        "coeficientes_no_nulos": 897981,
+        "rmse": 0.008303599336046043,
+        "max_abs_error": 0.0392411707739454,
+        "rmse_roseton": 0.00699485065250393,
+        "fuera_de_rango": 0.0
+      }
+    },
+    "0.15": {
+      "piramide": {
+        "conservados_por_capa": [
+          11.556752522786457,
+          12.63427734375,
+          15.511067708333334,
+          12.646484375,
+          17.057291666666664
+        ],
+        "conservados_total": 11.973439027370478,
+        "coeficientes_no_nulos": 62714,
+        "rmse": 0.030345725410326638,
+        "max_abs_error": 0.11979353693057357,
+        "rmse_roseton": 0.02962568407504101,
+        "fuera_de_rango": 0.00025431315104166663
+      },
+      "starlet": {
+        "conservados_por_capa": [
+          10.126495361328125,
+          10.260518391927082,
+          14.864349365234375,
+          10.45684814453125,
+          10.602569580078125
+        ],
+        "conservados_total": 11.262156168619791,
+        "coeficientes_no_nulos": 221423,
+        "rmse": 0.031150296713537612,
+        "max_abs_error": 0.11489748338350242,
+        "rmse_roseton": 0.031139557910581664,
+        "fuera_de_rango": 0.00025431315104166663
+      }
+    }
+  },
+  "ganancias": {
+    "finas": {
+      "g": [
+        3.0,
+        2.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "piramide": {
+        "rms_cambio": 0.05533228386123041,
+        "fuera_de_rango": 1.0159810384114585,
+        "min": -0.22542701909287138,
+        "max": 1.4807809228272646,
+        "rms_cambio_roseton": 0.07874805703321243
+      },
+      "starlet": {
+        "rms_cambio": 0.045693304757813996,
+        "fuera_de_rango": 0.5681355794270833,
+        "min": -0.21839370840960923,
+        "max": 1.3758843644474437,
+        "rms_cambio_roseton": 0.06690517054001568
+      },
+      "rms_diferencia_piramide_starlet": 0.012399372550203546
+    },
+    "gruesas": {
+      "g": [
+        1.0,
+        1.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "piramide": {
+        "rms_cambio": 0.06617522055139778,
+        "fuera_de_rango": 3.5970052083333335,
+        "min": -0.11904630356905085,
+        "max": 1.5233967013133531,
+        "rms_cambio_roseton": 0.12944314150653152
+      },
+      "starlet": {
+        "rms_cambio": 0.059576330175099466,
+        "fuera_de_rango": 2.462259928385417,
+        "min": -0.1245068490574534,
+        "max": 1.541175589896787,
+        "rms_cambio_roseton": 0.10690489316675152
+      },
+      "rms_diferencia_piramide_starlet": 0.02292205155032123
+    }
+  },
+  "desplazamiento": {
+    "1": {
+      "piramide": {
+        "dif_rel_capa1": 0.050488195693396236,
+        "cambio_energia_pct": [
+          0.06254581995004517,
+          0.012393284096286317,
+          0.05765330707060787,
+          0.0021894366516304587,
+          0.23562147517361356
+        ],
+        "capa_equivariante": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "rms_umbral_desplazado": 0.007185839157921175
+      },
+      "starlet": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          0.0,
+          1.946540794305415e-14,
+          2.4979154600630116e-14
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "rms_umbral_desplazado": 0.0
+      }
+    },
+    "2": {
+      "piramide": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.1251769534382468,
+          0.12773000959223046,
+          0.006817828302407375,
+          0.46513134333682604
+        ],
+        "capa_equivariante": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "rms_umbral_desplazado": 0.006540416725884752
+      },
+      "starlet": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.4979154600630116e-14
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "rms_umbral_desplazado": 0.0
+      }
+    },
+    "4": {
+      "piramide": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          0.41414889044422026,
+          0.11871737744178033,
+          0.8811496299080533
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "rms_umbral_desplazado": 0.0061701082498256555
+      },
+      "starlet": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.4979154600630116e-14
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "rms_umbral_desplazado": 0.0
+      }
+    },
+    "8": {
+      "piramide": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          1.3466362272242123e-14,
+          0.5877266332017093,
+          1.4466692013453257
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "rms_umbral_desplazado": 0.0052025427989989305
+      },
+      "starlet": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.4979154600630116e-14
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "rms_umbral_desplazado": 0.0
+      }
+    },
+    "16": {
+      "piramide": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          0.0,
+          1.9578715540650912e-14,
+          0.9277938701534426
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "rms_umbral_desplazado": 0.0024383195730672816
+      },
+      "starlet": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "rms_umbral_desplazado": 0.0
+      }
+    },
+    "32": {
+      "piramide": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          1.3466362272242123e-14,
+          1.9578715540650912e-14,
+          0.0
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "rms_umbral_desplazado": 0.0
+      },
+      "starlet": {
+        "dif_rel_capa1": 0.0,
+        "cambio_energia_pct": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.4979154600630116e-14
+        ],
+        "capa_equivariante": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "rms_umbral_desplazado": 0.0
+      }
+    }
+  }
+}
